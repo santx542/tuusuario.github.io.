@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Página Gratis</title>
+  <meta name="description" content="Página de prueba creada gratis con GitHub Pages." />
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin:0; padding:0; }
+    header { background:#111; color:#fff; padding:2rem; text-align:center; }
+    main { padding:1.5rem; max-width:900px; margin:0 auto; }
+    .card { border:1px solid #eee; padding:1rem; border-radius:10px; margin-bottom:1rem; }
+    footer { text-align:center; padding:1rem; color:#666; font-size:.9rem; }
+    @media (min-width:700px){ header { padding:3rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hola — esta es mi página gratis</h1>
+    <p>Publicada con GitHub Pages / Netlify / Wix — lo que prefieras.</p>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Sobre mí</h2>
+      <p>Breve descripción, servicios, o lo que quieras mostrar.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contacto</h2>
+      <p>Correo: correo@ejemplo.com</p>
+      <!-- Para formulario real, conecta con Formspree o Netlify Forms -->
+    </section>
+  </main>
+  <footer>
+    © <span id="year"></span> Tu Nombre
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
